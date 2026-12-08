@@ -22,6 +22,11 @@ DEPEND="
 RDEPEND="${DEPEND}"
 BDEPEND="virtual/pkgconfig"
 
+src_prepare() {
+	cmake_src_prepare
+	sed -i 's/add_library(acars_static /add_library(acars_static STATIC /' libacars/CMakeLists.txt || die
+}
+
 src_configure() {
 	local mycmakeargs=(
 		-DJANSSON="$(usex jansson)"
