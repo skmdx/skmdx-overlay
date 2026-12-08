@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pkgmetadata SYSTEM "https://www.gentoo.org/dtd/metadata.dtd">
+<pkgmetadata>
+	<upstream>
+		<remote-id type="github">szpajder/dumpvdl2</remote-id>
+	</upstream>
+	<use>
+		<flag name="protobuf">Enable raw AVLC binary output via <pkg>dev-libs/protobuf-c</pkg></flag>
+		<flag name="rtlsdr">Enable RTL-SDR support</flag>
+		<flag name="soapysdr">Enable SoapySDR support via <pkg>net-wireless/soapysdr</pkg></flag>
+		<flag name="sqlite">Enable SQLite aircraft database lookup via <pkg>dev-db/sqlite</pkg></flag>
+		<flag name="zeromq">Enable ZeroMQ output via <pkg>net-libs/zeromq</pkg></flag>
+	</use>
+</pkgmetadata>

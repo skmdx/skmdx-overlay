@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pkgmetadata SYSTEM "https://www.gentoo.org/dtd/metadata.dtd">
+<pkgmetadata>
+	<upstream>
+		<remote-id type="github">szpajder/libacars</remote-id>
+	</upstream>
+	<use>
+		<flag name="jansson">Enable JSON message parsing via <pkg>dev-libs/jansson</pkg></flag>
+		<flag name="xml">Enable XML pretty-printing via <pkg>dev-libs/libxml2</pkg></flag>
+		<flag name="zlib">Enable MIAM decompression via <pkg>virtual/zlib</pkg></flag>
+	</use>
+</pkgmetadata>
